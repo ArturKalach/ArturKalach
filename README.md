@@ -14,6 +14,7 @@ ideas, and harder problems to solve.
 🔭 **Currently:** going deeper into native iOS (Swift) and Android (Kotlin), and exploring Flutter.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artur-kalach-99477b138/)
+[![CV](https://img.shields.io/badge/CV-Read-2EA44F?logo=readthedocs&logoColor=white)](https://github.com/ArturKalach/Curriculum-Vitae)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%F0%9F%92%9C-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ArturKalach)
 
 </div>
